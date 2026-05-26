@@ -5,3 +5,7 @@ const age=23;
     balance+=vaule;
  }
  console.log("Hello World");
+
+ function update(){
+   
+ }

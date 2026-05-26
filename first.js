@@ -4,3 +4,4 @@ const age=23;
  function updateBalance(vaule){
     balance+=vaule;
  }
+ console.log("Hello World");

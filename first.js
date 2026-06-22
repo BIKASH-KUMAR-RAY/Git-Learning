@@ -6,6 +6,4 @@ const age=23;
  }
  console.log("Hello World");
 
- function update(){
-   
- }
+ console.log("Latest update");

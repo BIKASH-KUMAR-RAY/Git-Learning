@@ -7,3 +7,8 @@ const age=23;
  console.log("Hello World");
 
  console.log("Latest update");
+
+ //I am fixing some Bug
+
+ console.log("Bug fixed");
+ 
